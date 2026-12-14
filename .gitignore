@@ -20,3 +20,8 @@ inventory.db
 
 # Logs
 *.log
+
+*.db
+instance/
+*.py[cod]
+.venv/
